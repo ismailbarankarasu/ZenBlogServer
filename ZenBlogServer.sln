@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35521.163
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{9548A5BD-B7F6-4451-A6CC-D797DF37E0E9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{39488AFC-81CB-4914-A012-CCCD492229F3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{4E73C9D4-EB88-4A0F-A9D8-DB646C4CB8E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZenBlog.Domain", "Core\ZenBlog.Domain\ZenBlog.Domain.csproj", "{7D955DCC-08FA-4B9A-B566-3C22DD6B32A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZenBlog.Application", "Core\ZenBlog.Application\ZenBlog.Application.csproj", "{CF68AE18-8DC3-4840-B92C-48C9D22B4149}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZenBlog.Persistence", "Infrastructure\ZenBlog.Persistence\ZenBlog.Persistence.csproj", "{934CD77A-ACFC-45AC-BB2A-CE4EB9A989A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZenBlog.Infrastructure", "Infrastructure\ZenBlog.Infrastructure\ZenBlog.Infrastructure.csproj", "{A946421A-FFF4-40D2-B5AD-44D53E2993B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZenBlog.API", "Presentation\ZenBlog.API\ZenBlog.API.csproj", "{76FDEF8E-AA00-446B-83CF-3D79C236E44A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D955DCC-08FA-4B9A-B566-3C22DD6B32A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D955DCC-08FA-4B9A-B566-3C22DD6B32A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D955DCC-08FA-4B9A-B566-3C22DD6B32A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D955DCC-08FA-4B9A-B566-3C22DD6B32A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF68AE18-8DC3-4840-B92C-48C9D22B4149}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF68AE18-8DC3-4840-B92C-48C9D22B4149}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF68AE18-8DC3-4840-B92C-48C9D22B4149}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF68AE18-8DC3-4840-B92C-48C9D22B4149}.Release|Any CPU.Build.0 = Release|Any CPU
+		{934CD77A-ACFC-45AC-BB2A-CE4EB9A989A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{934CD77A-ACFC-45AC-BB2A-CE4EB9A989A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{934CD77A-ACFC-45AC-BB2A-CE4EB9A989A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{934CD77A-ACFC-45AC-BB2A-CE4EB9A989A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A946421A-FFF4-40D2-B5AD-44D53E2993B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A946421A-FFF4-40D2-B5AD-44D53E2993B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A946421A-FFF4-40D2-B5AD-44D53E2993B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A946421A-FFF4-40D2-B5AD-44D53E2993B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76FDEF8E-AA00-446B-83CF-3D79C236E44A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76FDEF8E-AA00-446B-83CF-3D79C236E44A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76FDEF8E-AA00-446B-83CF-3D79C236E44A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76FDEF8E-AA00-446B-83CF-3D79C236E44A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7D955DCC-08FA-4B9A-B566-3C22DD6B32A6} = {9548A5BD-B7F6-4451-A6CC-D797DF37E0E9}
+		{CF68AE18-8DC3-4840-B92C-48C9D22B4149} = {9548A5BD-B7F6-4451-A6CC-D797DF37E0E9}
+		{934CD77A-ACFC-45AC-BB2A-CE4EB9A989A4} = {39488AFC-81CB-4914-A012-CCCD492229F3}
+		{A946421A-FFF4-40D2-B5AD-44D53E2993B4} = {39488AFC-81CB-4914-A012-CCCD492229F3}
+		{76FDEF8E-AA00-446B-83CF-3D79C236E44A} = {4E73C9D4-EB88-4A0F-A9D8-DB646C4CB8E2}
+	EndGlobalSection
+EndGlobal
